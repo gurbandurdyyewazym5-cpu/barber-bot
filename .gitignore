@@ -1,0 +1,8 @@
+# Secrets: the real token lives only here
+.env
+
+# Installed libraries
+node_modules/
+
+# Bookings of real clients
+data/
